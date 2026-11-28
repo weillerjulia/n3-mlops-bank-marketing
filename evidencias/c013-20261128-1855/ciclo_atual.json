@@ -1,0 +1,73 @@
+{
+  "cycle_id": "c013-20261128-1855",
+  "data_version": "v008-7803f4a3",
+  "execucao": {
+    "gatilho": "schedule",
+    "github_run_id": "46178396014",
+    "github_run_url": "https://github.com/weillerjulia/n3-mlops-bank-marketing/actions/runs/46178396014",
+    "commit": "2c9e2f4",
+    "iniciado_em": "2026-11-28T18:55:57+00:00"
+  },
+  "lote": {
+    "novo": false,
+    "lote": null,
+    "periodos": [],
+    "linhas": 0
+  },
+  "drift_alerta": false,
+  "features_com_drift": [],
+  "psi_max": null,
+  "run_etl": "5e9d5f0263ea427f8423003cfa1a0d60",
+  "features_eleitas": [
+    "euribor3m",
+    "emp.var.rate",
+    "cons.price.idx",
+    "month",
+    "nr.employed",
+    "contact",
+    "poutcome",
+    "cons.conf.idx"
+  ],
+  "run_votacao": "32ec3ff212c244f8bbae49fcc0485065",
+  "candidatos": {
+    "A": {
+      "run_id": "8e1ccd8c085f49119d7513ab6818072d",
+      "algoritmo": "regressao_logistica",
+      "val": {
+        "average_precision": 0.44026452042082914,
+        "roc_auc": 0.8051742163241105,
+        "f1": 0.46153846153846156,
+        "precision": 0.3569682151589242,
+        "recall": 0.6527570789865872,
+        "prevalencia": 0.10990990990990991,
+        "conversao_top": 0.35872235872235875,
+        "lift_top": 3.263785394932936,
+        "captura_top": 0.6527570789865872
+      },
+      "cv_average_precision_media": 0.438252516511384,
+      "cv_average_precision_desvio": 0.019573929031520183
+    },
+    "B": {
+      "run_id": "cc94ba58bdad4b888e0a63f4594d96aa",
+      "algoritmo": "random_forest",
+      "val": {
+        "average_precision": 0.463191906954557,
+        "roc_auc": 0.8188581361379229,
+        "f1": 0.45898339204831407,
+        "precision": 0.3465045592705167,
+        "recall": 0.6795827123695977,
+        "prevalencia": 0.10990990990990991,
+        "conversao_top": 0.36363636363636365,
+        "lift_top": 3.30849478390462,
+        "captura_top": 0.6616989567809239
+      },
+      "cv_average_precision_media": 0.4561859035807971,
+      "cv_average_precision_desvio": 0.02337757694518285
+    }
+  },
+  "decisao": {
+    "decisao": "MANTIDO",
+    "motivo": "Candidato (0.4632) não supera o vigente (0.4666) pelo limiar de 0.005; vigente preservado."
+  },
+  "run_decisao": "f4b359458b5046319cc12175d20e5d5c"
+}
